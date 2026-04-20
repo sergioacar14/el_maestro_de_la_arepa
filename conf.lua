@@ -1,0 +1,1 @@
+# Configuración de ventana y FPS

@@ -19,7 +19,7 @@ local sonidoHover
 local hoverActual = nil
 local hoverAnterior = nil
 
--- [NUEVO] Gestor de música dinámica
+--  Gestor de música dinámica
 local musicaFondo 
 local musicaNiveles = {}
 local musicaActual = nil 
@@ -183,7 +183,7 @@ local function cargarSonidoSeguro(ruta, tipo)
     end
 end
 
--- [NUEVO] Función centralizada para controlar cambios de música
+--  Función centralizada para controlar cambios de música
 local function cambiarMusica(nuevaPista)
     if musicaActual == nuevaPista then return end -- No hacer nada si ya es la correcta
     
